@@ -1,0 +1,48 @@
+{
+  "name": "codex-actionway-product-ad-creator",
+  "version": "0.1.0",
+  "description": "A Codex skill that turns one product image or app screenshot into a finished vertical ad with Actionway-generated video, voiceover, and music.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Francesco Mistero",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kappaemme-git/actionway-product-ad-creator.git"
+  },
+  "homepage": "https://github.com/Kappaemme-git/actionway-product-ad-creator#readme",
+  "bugs": {
+    "url": "https://github.com/Kappaemme-git/actionway-product-ad-creator/issues"
+  },
+  "bin": {
+    "codex-actionway-product-ad-creator": "bin/install.js"
+  },
+  "files": [
+    "create-product-ads-with-actionway",
+    "bin",
+    "assets",
+    "demo",
+    "README.md",
+    "POST.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "codex",
+    "skill",
+    "actionway",
+    "product-ad",
+    "app-promo",
+    "image-to-video",
+    "text-to-speech",
+    "ai-video"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

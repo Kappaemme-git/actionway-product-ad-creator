@@ -1,0 +1,4 @@
+interface:
+  display_name: "Actionway Product Ad Creator"
+  short_description: "Turn a product image into a finished vertical ad"
+  default_prompt: "Use $create-product-ads-with-actionway to turn this product image into a short vertical advertisement, and show every Actionway quote before spending."

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title description">
+  <title id="title">Sponsored by Actionway</title>
+  <description id="description">One CLI for external AI services</description>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11131a"/>
+      <stop offset="1" stop-color="#27213f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="28" fill="url(#bg)"/>
+  <circle cx="90" cy="110" r="48" fill="#8b5cf6"/>
+  <path d="M69 111h42M90 90v42" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <text x="170" y="94" fill="#b8a5ff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="3">SPONSORED BY</text>
+  <text x="168" y="152" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800">Actionway</text>
+  <text x="760" y="119" fill="#ded8f5" font-family="Arial, Helvetica, sans-serif" font-size="27">External AI services. One CLI.</text>
+</svg>

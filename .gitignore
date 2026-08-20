@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+*.tgz
+__pycache__/
+*.pyc
+
+# Keep the final public demo, not intermediate generated assets.
+outputs/*
+!outputs/microdex-product-ad.mp4
